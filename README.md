@@ -132,6 +132,7 @@
 | **SimpleMem** | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) | 开源 | 终身记忆层，支持跨对话的项目历史记忆。 |
 | **Supermemory** | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 云原生 | 基于 Cloudflare 生态，构建分布式的个人 AI 记忆大脑。 |
 | **Khoj** | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 多端 | 个人 AI 副驾驶，深度集成 Markdown 文档与笔记。 |
+| **Brain4Agent** | [SparkofSpike/Brain4Agent](https://github.com/SparkofSpike/Brain4Agent) | MCP/SQLite | 检索路径零模型调用：记忆存单个 SQLite 文件，BM25 走字符 bigram，索引端与查询端分词不同（索引保留词与 bigram，查询端去掉疑问词与英文停用词并折叠词形）；`corpus_missing` 与 `missing_terms` 分开回报，是否拒答交给调用方；Apache-2.0，CLI 与 stdio MCP。只有词法检索，无向量与图谱 |
 
 ---
 
