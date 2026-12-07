@@ -132,6 +132,7 @@
 | **SimpleMem** | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) | 开源 | 终身记忆层，支持跨对话的项目历史记忆。 |
 | **Supermemory** | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 云原生 | 基于 Cloudflare 生态，构建分布式的个人 AI 记忆大脑。 |
 | **Khoj** | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 多端 | 个人 AI 副驾驶，深度集成 Markdown 文档与笔记。 |
+| **Knovum** | [madebyzan/knovum](https://github.com/madebyzan/knovum) | MCP/桌面应用 | 本地知识库桌面端，笔记、录音、PDF 存在本机，转写与 OCR 离线完成，通过 loopback MCP 让 Agent 拿到带原文出处的答案。 |
 
 ---
 
