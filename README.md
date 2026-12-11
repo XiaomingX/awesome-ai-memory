@@ -132,6 +132,7 @@
 | **SimpleMem** | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) | 开源 | 终身记忆层，支持跨对话的项目历史记忆。 |
 | **Supermemory** | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 云原生 | 基于 Cloudflare 生态，构建分布式的个人 AI 记忆大脑。 |
 | **Khoj** | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 多端 | 个人 AI 副驾驶，深度集成 Markdown 文档与笔记。 |
+| **KYB** | [alex09x/kyb](https://github.com/alex09x/kyb) | MCP/Git | 多个编码代理共享的记忆：基于 Git 的带版本知识库，含任务与事故记录，支持关键词与向量混合检索，可通过 CLI、HTTP API 和 MCP 访问。 |
 
 ---
 
