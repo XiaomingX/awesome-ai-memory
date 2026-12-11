@@ -196,6 +196,7 @@
 | **mcp-memory** | [samwang0723/mcp-memory](https://github.com/samwang0723/mcp-memory) | MCP/Redis | 使用 Redis Graph 作为后端的知识图谱 MCP 服务器。 |
 | **Memorix** | [avids2/memorix](https://github.com/avids2/memorix) | MCP | 本地优先的跨工具共享记忆层，支持 Claude Code / Codex / Cursor / OpenCode 等。 |
 | **mcp-memory (OKF)** | [fellowgeek/mcp-memory](https://github.com/fellowgeek/mcp-memory) | MCP/SQLite | 基于 Open Knowledge Format v0.2 + SQLite FTS5 的持久记忆服务，Markdown 可读可审计。 |
+| **cocomem** | [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) | MCP/SQLite | 在本地全文搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 五种 Agent 的会话日志：对磁盘上已有的日志建立 SQLite FTS5 索引，不上传任何数据；提供 CLI、stdio MCP 服务器与 Skill。 |
 
 ---
 
