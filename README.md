@@ -196,6 +196,7 @@
 | **mcp-memory** | [samwang0723/mcp-memory](https://github.com/samwang0723/mcp-memory) | MCP/Redis | 使用 Redis Graph 作为后端的知识图谱 MCP 服务器。 |
 | **Memorix** | [avids2/memorix](https://github.com/avids2/memorix) | MCP | 本地优先的跨工具共享记忆层，支持 Claude Code / Codex / Cursor / OpenCode 等。 |
 | **mcp-memory (OKF)** | [fellowgeek/mcp-memory](https://github.com/fellowgeek/mcp-memory) | MCP/SQLite | 基于 Open Knowledge Format v0.2 + SQLite FTS5 的持久记忆服务，Markdown 可读可审计。 |
+| **Kylrix** | [Kylrix/kylrix](https://github.com/Kylrix/kylrix) | MCP/本地优先 | 本地优先的 Agent 工作区与加密保险库，提供 Ideas、Goals、Agent Sessions 等持久记忆，可通过 CLI、REST API 与 MCP 访问。 |
 
 ---
 
