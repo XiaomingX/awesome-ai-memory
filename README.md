@@ -196,6 +196,7 @@
 | **mcp-memory** | [samwang0723/mcp-memory](https://github.com/samwang0723/mcp-memory) | MCP/Redis | 使用 Redis Graph 作为后端的知识图谱 MCP 服务器。 |
 | **Memorix** | [avids2/memorix](https://github.com/avids2/memorix) | MCP | 本地优先的跨工具共享记忆层，支持 Claude Code / Codex / Cursor / OpenCode 等。 |
 | **mcp-memory (OKF)** | [fellowgeek/mcp-memory](https://github.com/fellowgeek/mcp-memory) | MCP/SQLite | 基于 Open Knowledge Format v0.2 + SQLite FTS5 的持久记忆服务，Markdown 可读可审计。 |
+| **KRouter** | [krouter-memory/KRouter](https://github.com/krouter-memory/KRouter) | MCP/Skills | 100% 离线本地优先记忆层（纯 Markdown + Git），零写入 Token、支持决策取代链（`supersedes`）与本地 2B 拒答门卫，支持 Claude Code / Codex / Cursor / Gemini CLI。 |
 
 ---
 
