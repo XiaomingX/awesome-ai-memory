@@ -28,6 +28,7 @@
 | **MemDelta** | [arXiv 2606.29914](https://arxiv.org/abs/2606.29914) | 指出 agent 记忆评测中的隐藏混淆变量并给出受控基线，质疑此前评测结论的可比性。 |
 | **Diagnosing Retrieval vs. Utilization** | [arXiv 2603.02473](https://arxiv.org/abs/2603.02473) | 实证发现：检索质量对最终效果的影响远大于写入/压缩策略，原始分块即可媲美复杂事实抽取。 |
 | **How Memory Management Impacts LLM Agents** | [ACL 2026](https://aclanthology.org/2026.acl-long.27.pdf) | 系统研究"经验跟随"行为，揭示错误传播与错位经验回放，提出基于历史的记忆删除策略。 |
+| **MixUA** | [arXiv 2611.10439](https://arxiv.org/abs/2611.10439) | 把各条独立的用户-Agent 轨迹提炼为经验，再按"谁能受益、可向谁披露"归入用户-Agent 对、用户、Agent 或全局四种作用域；配套 CrossLearnBench 在 agent 任务上同时考察用户偏好与隐私探针。 |
 
 ### 新数据集与基准
 
